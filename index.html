@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunghyeok Bae - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- 기본 스타일 설정 --- */
+        :root {
+            --primary-color: #003458; /* 한양대 메인 컬러와 유사한 네이비 */
+            --text-color: #333;
+            --bg-color: #f9f9f9;
+            --section-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: var(--section-bg);
+            padding: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        /* --- 헤더 영역 --- */
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #555;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+        }
+
+        /* --- 섹션 공통 스타일 --- */
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: #222;
+        }
+
+        .date {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        p {
+            margin-top: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* --- Education & Work 항목 스타일 --- */
+        .item {
+            margin-bottom: 25px;
+        }
+
+        .location {
+            font-size: 0.9rem;
+            color: #555;
+            float: right;
+        }
+
+        /* --- Skills 그리드 --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category strong {
+            display: block;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        /* --- 반응형 (모바일) --- */
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                padding: 20px;
+                border-radius: 0;
+                box-shadow: none;
+            }
+            .location {
+                float: none;
+                display: block;
+            }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>배 성 혁 (Sunghyeok Bae)</h1>
+            <div class="subtitle">Ph.D. Candidate in Nano-Optoelectronics</div>
+            
+            <div class="contact-info">
+                <span class="contact-item">📧 brian0073@hanyang.ac.kr</span>
+                <span class="contact-item">📱 010-5652-1173</span>
+                <span class="contact-item">📍 경기도 안산시 상록구 사동 1277-8, 402호</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>Education</h2>
+            
+            <div class="item">
+                <span class="location">Seoul Campus</span>
+                <h3>한양대학교 (Hanyang University)</h3>
+                <div class="date">2025.03 ~ 현재</div>
+                <p>나노광전자학과 석·박사 통합과정 재학 (2기)</p>
+            </div>
+
+            <div class="item">
+                <span class="location">ERICA Campus</span>
+                <h3>한양대학교 (Hanyang University ERICA)</h3>
+                <div class="date">2019.03 ~ 2025.02</div>
+                <p>전자공학부 공학사 (B.S.) 졸업</p>
+            </div>
+
+            <div class="item">
+                <h3>대전대신고등학교</h3>
+                <div class="date">2017.03 ~ 2020.02</div>
+                <p>졸업</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Research Interests</h2>
+            <ul>
+                <li><strong>Silicon Photonics:</strong> SiN/Glass 플랫폼 기반 광집적회로(PICs) 설계 및 제작</li>
+                <li><strong>Active Photonic Devices:</strong> IGZO 등 산화물 반도체를 활용한 모놀리식 집적 광 변조기 연구</li>
+                <li><strong>Next-Gen Computing:</strong> CPO(Co-Packaged Optics)를 위한 광 인터포저 및 저전력 소자 개발</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="item">
+                <h3>산화물 반도체를 활용한 SiN/Glass 플랫폼 기반 다기능 Active Photonic 소자 개발</h3>
+                <div class="date">2025.03 ~ 현재 | 주연구원</div>
+                <ul>
+                    <li>IGZO TFT 기반 광 변조 소자 구조 설계 및 시뮬레이션 최적화</li>
+                    <li>SiN 도파로 손실 개선 및 단위 소자 공정 프로세스 확립 (IBS, ALD 활용)</li>
+                    <li>소자 제작 및 광/전기적 특성 평가 (I-V, Insertion Loss 분석) 및 수율 개선</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <strong>Simulation & Design</strong>
+                    <ul>
+                        <li>Lumerical (FDTD, MODE)</li>
+                        <li>Python (gdsfactory)</li>
+                        <li>AutoCAD</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <strong>Fabrication</strong>
+                    <ul>
+                        <li>Thin Film: IBS, Thermal ALD, E-beam Evaporator</li>
+                        <li>Patterning: Photolithography, Lift-off</li>
+                        <li>Etching: Wet (BOE), Dry Etching</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <strong>Measurement</strong>
+                    <ul>
+                        <li>Optical Spectrum Analysis</li>
+                        <li>Semiconductor Parameter Analyzer (I-V, C-V)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Languages</h2>
+            <ul>
+                <li><strong>Korean:</strong> Native</li>
+                <li><strong>English:</strong> TOEIC Speaking IM2</li>
+            </ul>
+        </section>
+    </div>
+
+</body>
+</html>
